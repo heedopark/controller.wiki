@@ -12,9 +12,10 @@ Welcome to the controller wiki!
            * VBat / X1 / X2 / Y1 / Y2 / Boost_Mo / VRef
                * 50ms 간격으로 전송
            * Packet Format
-                $vbat,x1,x2,y1,y2,boost,vref,0
+                $vbat,boost,vref,org,0
                * vbat,boost,vref 는 전압값에 대한 ADC read Value
-               * x1,x2,y1,y2 는 모터 전압출력값 1 -> Hight, 0 -> Low
+               * org는 hall IC status 1 -> High, 0 -> Low
+               * _x1,x2,y1,y2 는 모터 전압출력값 1 -> High, 0 -> Low_
 
 ## Result 
    * x1,x2,y1,y2는 순차적으로 값 전송
